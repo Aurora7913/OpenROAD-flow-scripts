@@ -1153,6 +1153,7 @@ SYNTH_ARGS:
     Optional synthesis variables for yosys.
   stages:
     - synth
+  default: -noabc
 SYNTH_OPERATIONS_ARGS:
   description: >
     Extra arguments appended to the Yosys synth command operations list.
